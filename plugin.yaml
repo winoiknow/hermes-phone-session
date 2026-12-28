@@ -1,0 +1,10 @@
+name: phone-session
+version: 1.0.0
+description: >-
+  Connects phone tool calls to the phone the conversation is on. Fills in the session code itself,
+  so the model never has to find or copy it.
+author: winoiknow
+license: MIT
+provides_middleware:
+  - llm_request
+  - tool_request
